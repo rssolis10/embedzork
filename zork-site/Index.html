@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Zork Online</title>
+
+    <!-- Retro styling -->
+    <style>
+        body {
+            background-color: black;
+            color: #00ff00;
+            font-family: monospace;
+            margin: 0;
+            padding: 20px;
+        }
+
+        #game {
+            max-width: 900px;
+            margin: auto;
+            border: 2px solid #00ff00;
+            padding: 15px;
+            box-shadow: 0 0 15px #00ff00;
+        }
+
+        h1 {
+            text-align: center;
+            color: #00ff00;
+        }
+    </style>
+
+    <!-- Zork interpreter -->
+    <script src="https://unpkg.com/parchment"></script>
+</head>
+
+<body>
+    <h1>ZORK</h1>
+    <div id="game"></div>
+
+    <script>
+        parchment.load({
+            story: "zork1.z5",
+            container: "game"
+        });
+    </script>
+</body>
+</html>
